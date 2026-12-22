@@ -1,60 +1,56 @@
-<h1 align="center">Hi, I'm Muhammad Haseeb Tariq 👋</h1>
-<h3 align="center">🚀 C# & Java Developer | Passionate about Software Architecture</h3>
+# Hi, I'm Muhammad Haseeb Tariq 👋
 
----
+### Full-Stack Developer | Java • Spring Boot • React.js • PostgreSQL | BSSE 2026
 
-### 🔥 About Me  
-- 💻 Experienced in **C#, Java, .NET**  
-- 🛠 Skilled in building scalable **Windows & Web Applications**  
-- 🎯 Interested in **Software Design Patterns, DDD, and System Architecture**  
-- 🏆 Developer of **PC Emporium** – A complete PC retail management system  
-- 🎯 Always learning and improving my coding skills  
+I am a software engineer from Rawalpindi, Pakistan. I build web applications end to end, with a strong focus on backend engineering and real-time systems.
 
----
+- 🎓 BSSE, PMAS Arid Agriculture University Rawalpindi (2026), CGPA 3.74
+- 💻 Core stack: **Java, Spring Boot, React.js, PostgreSQL, WebSockets**
+- 🧰 Also work with: Node.js, Express, Prisma, Tailwind CSS, C# / .NET, Docker, Git
+- 🌍 Portfolio: [muhammadhaseebtariq.vercel.app](https://muhammadhaseebtariq.vercel.app/)
+- 💼 LinkedIn: [in/muhammad-haseeb-tariq](https://www.linkedin.com/in/muhammad-haseeb-tariq/)
+- 📫 Email: mht34579@gmail.com
 
-### 🚀 Tech Stack  
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java)
-![SQL Server](https://img.shields.io/badge/-SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)  
-![Assembly](https://img.shields.io/badge/-Assembly-525252?style=flat-square&logo=assemblyscript&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-![Visual Studio](https://img.shields.io/badge/-Visual_Studio-5C2D91?style=flat-square&logo=visual-studio)
-![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea)  
+## 🛠 Tech Stack
 
----
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
 
-### 📂 Featured Projects  
-#### 🖥 PC Emporium (Retail Management System)  
-A **full-fledged PC retail management system**, built with **C# and SQL Server**.  
-🔗 [GitHub Repo](https://github.com/Muhammad-haseebT/billing-inventory-management-software)  
+## 🚀 Featured Projects
 
-#### ✈ Air Blue (Airline Management System)  
-A **console-based** flight and ticket management system using **Java and SQL Server**.  
-🔗 [GitHub Repo](https://github.com/Muhammad-haseebT/Airline-sSystem-with-databse)  
+### 🏆 BIIT Sports — Multi-Sport Tournament & Live Scoring Platform
+Final Year Project (80/80). A full-stack platform for university sports tournaments with 9 sport modules, 55 database tables and real-time scoring over WebSockets.
+**Java Spring Boot · React.js · PostgreSQL · WebSockets · JWT · Docker**
+Backend: [live-score-backend](https://github.com/Muhammad-haseebT/live-score-backend) · Frontend: [biit-sports-frontend](https://github.com/Muhammad-haseebT/biit-sports-frontend)
 
-#### 🏢 Employee Management System  
-A **C# Windows Forms** project with an advanced attendance feature and employee management.  
-🔗 [GitHub Repo](https://github.com/Muhammad-haseebT/Employee-Management-System)  
+### 🛍 Kiswa Essentials — E-Commerce Store
+A full-stack e-commerce store with product catalog, cart and checkout. Integrated Stripe and JazzCash payments.
+**React.js · Tailwind CSS · Node.js · Express · Prisma · PostgreSQL**
+Live: [kiswa-essentials.vercel.app](https://kiswa-essentials.vercel.app/) · Code: [kiswa-essentials](https://github.com/Muhammad-haseebT/kiswa-essentials)
 
-#### 🏗 Assembly Language Projects  
-A collection of **Assembly Language** projects covering various system-level implementations.  
-🔗 [GitHub Repo](https://github.com/Muhammad-haseebT/Assembley-)  
+### 🥚 ShahApp — Business Management Android App
+An Android business management app for an eggs distribution business, with a Node.js backend for suppliers, stock, expenses and reports.
+**Kotlin · Android · Node.js**
+Code: [shahApp](https://github.com/Muhammad-haseebT/shahApp)
 
----
+### 🖥 Billing & Inventory Management Software
+A desktop application for billing, stock and inventory management.
+**C# · .NET WinForms · SQL Server**
+Code: [billing-inventory-management-software](https://github.com/Muhammad-haseebT/billing-inventory-management-software)
 
-### 📊 GitHub Stats  
-![Muhammad Haseeb Tariq's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muhammad-haseebT&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-haseebT&layout=compact&theme=tokyonight)  
+### 🌐 Personal Portfolio
+My portfolio site built with React.
+Live: [muhammadhaseebtariq.vercel.app](https://muhammadhaseebtariq.vercel.app/) · Code: [portfolio-website](https://github.com/Muhammad-haseebT/portfolio-website)
 
----
+## 📫 Connect with Me
 
-### 📫 Connect with Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/muhammad-haseeb-17381b31a)  
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](https://github.com/Muhammad-haseebT)  
-✉ Email: mht34579@gmail.com  
+[LinkedIn](https://www.linkedin.com/in/muhammad-haseeb-tariq/) · [Portfolio](https://muhammadhaseebtariq.vercel.app/) · [Email](mailto:mht34579@gmail.com)
 
----
-
-🚀 _"Code is like a poem; it has to be short and elegant."_  
-⭐ **If you like my work, don't forget to star my repositories!**  
+⭐ If you like my work, feel free to star my repositories!
